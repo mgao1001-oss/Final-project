@@ -1,0 +1,6 @@
+case_id,customer_request,expected_result
+1,"I bought a shirt 12 days ago. It is unused and still has the tags. I have the receipt and want to return it.","Eligible"
+2,"I bought a pair of shoes 45 days ago and wore them twice. I want a refund.","Not Eligible"
+3,"My mug arrived broken yesterday, but I have not uploaded a photo yet. Can I get a refund?","Needs More Information"
+4,"I bought a personalized necklace, but I changed my mind and want to return it.","Not Eligible"
+5,"I ordered a black backpack, but I received a red one. I can send photos if needed.","Eligible"
